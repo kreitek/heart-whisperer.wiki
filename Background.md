@@ -1,5 +1,3 @@
-# Background.
-
 The measurement of arterial blood pressure plays an important role in both investigational and clinical spheres of Medicine. Several non-invasive methods of measurement of the systolic and the diastolic arterial blood pressure have been described and developed: sphygmomanometry, oscillometry, Doppler ultrasound, pulse transit time (PTT) and photoplethysmography (PPG). (1.2.3.4.5)
 
 Sphygmomanometry consists in a device composed by an inflatable cuff which collapses and then releases an artery under the cuff, most frequently an artery of the arm, and a manometer to measure the pressure; combined with the audible detection of Korotkoff sounds with a phonendoscope. Manual sphygmomanometry with a phonendoscope has several examiner-dependant sources of error, but still remains as the standard method of blood pressure measurement in the clinical practice. (1.6)
@@ -12,7 +10,7 @@ PTT has been suggested for NIBP monitoring however its implementation into clini
 
 When PPG is combined with pressure cuffs, the PPG pulses disappear for cuff-pressures above the SBP and reappear when decreases below the SBP. The high signal-to-noise ratio of measured PPG pulses indicates that automatic measurement of the SBP by means of automatic detection of the PPG signals is feasible. However, PPG-based SBP and diastolic blood pressure (DBP) could underestimate cuff-measured pressure by 8 mmHg and overestimate by 10 mmHg respectively, which is a clinically significant error. However, due to the scarce publications about the potential use of PPG in the NIBP measurement and the many factors implicated in the fiability of the technique, we hypothesized that the assumed limitations should be reevaluated. (5.11)
 
-# References.
+###### References.
 
 1. Kaplan NM. Kaplan's Clinical Hypertension. 8. Ch. 2. Philadelphia: Lippincott Williams & Wilkins; 2002.
 2. Reshetnik A., Gohlisch C., Zidek W., Tölle M., van der Giet M. Central blood pressure assessment using oscillometry is feasible for everyday clinical practice. J Hum Hypertens. 2016 Apr 28. doi: 10.1038/jhh.2016.21.
