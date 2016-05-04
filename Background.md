@@ -1,11 +1,19 @@
 # Background.
+
 The measurement of arterial blood pressure plays an important role in both investigational and clinical spheres of Medicine. Several non-invasive methods of measurement of the systolic and the diastolic arterial blood pressure have been described and developed: sphygmomanometry, oscillometry, Doppler ultrasound, pulse transit time (PTT) and photoplethysmography (PPG). (1.2.3.4.5)
+
 Sphygmomanometry consists in a device composed by an inflatable cuff which collapses and then releases an artery under the cuff, most frequently an artery of the arm, and a manometer to measure the pressure; combined with the audible detection of Korotkoff sounds with a phonendoscope. Manual sphygmomanometry with a phonendoscope has several examiner-dependant sources of error, but still remains as the standard method of blood pressure measurement in the clinical practice. (1.6)
+
 Oscillometry is the most extended method for automatic non-invasive blood pressure (NIBP) measurement. It is based on the analysis of the pressure waves in the cuff during cuff deflation after inflating it above the systolic blood pressure (SBP). The process is similar to that of the manual sphygmomanometry, so it is known as automatic sphygmomanometry. The estimation of the pressure by empirical criteria is the main source of error in oscillometry since it is dependant on cuff and arterial factors. (7)
+
 Trans-esophageal and thoracic echocardiography or Doppler is a feasible technique for non-invasive, real-time measurement of arterial blood flow and blood pressure. Information is obtained from the size, shape, and changes in shape of the velocity waveforms of arterial blood flow. Minute distance, the product of waveform area (stroke distance) and heart rate, provides a measure of cardiac output. This technique provides a useful alternative to invasive hemodynamic monitoring, both in the ICU and perioperatively. (3.8)
+
 PTT has been suggested for NIBP monitoring however its implementation into clinical practice was hampered by lack of non-expensive practical solutions. In this case, there might be a need for an improved measurement accuracy of the sensors and data processing techniques in use. The applicability of the Moens-Korteweg equation used in the estimation is also questionable for young people having flexible arteries. In this later case, significant radius changes do occur in the large arteries during exercise, which might counteract a PTT decrease with the blood pressure elevation. These radius effects are excluded from the Moens-Korteweg model. (4.9.10)
+
 When PPG is combined with pressure cuffs, the PPG pulses disappear for cuff-pressures above the SBP and reappear when decreases below the SBP. The high signal-to-noise ratio of measured PPG pulses indicates that automatic measurement of the SBP by means of automatic detection of the PPG signals is feasible. However, PPG-based SBP and diastolic blood pressure (DBP) could underestimate cuff-measured pressure by 8 mmHg and overestimate by 10 mmHg respectively, which is a clinically significant error. However, due to the scarce publications about the potential use of PPG in the NIBP measurement and the many factors implicated in the fiability of the technique, we hypothesized that the assumed limitations should be reevaluated. (5.11)
+
 # References.
+
 1. Kaplan NM. Kaplan's Clinical Hypertension. 8. Ch. 2. Philadelphia: Lippincott Williams & Wilkins; 2002.
 2. Reshetnik A., Gohlisch C., Zidek W., Tölle M., van der Giet M. Central blood pressure assessment using oscillometry is feasible for everyday clinical practice. J Hum Hypertens. 2016 Apr 28. doi: 10.1038/jhh.2016.21.
 3. de Bisschop C., Montaudon M., Glénet S., Guénard H. Feasibility of intercostal blood flow measurement by echo-Doppler technique in healthy subjects. Clin Physiol Funct Imaging. 2015 Oct 2. doi: 10.1111/cpf.12298.
